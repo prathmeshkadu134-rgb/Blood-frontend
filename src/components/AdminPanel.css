@@ -1,0 +1,91 @@
+.admin-container {
+  padding: 4rem 2rem;
+  background-color: rgb(15, 15, 18);
+  min-height: calc(100vh - 80px);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.admin-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+.admin-title {
+  color: rgb(212, 175, 55);
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+.admin-subtitle {
+  color: rgba(240, 240, 240, 0.7);
+  font-size: 1.1rem;
+}
+.admin-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.admin-tab {
+  padding: 1rem 2rem;
+  background-color: rgb(25, 25, 30);
+  border: 1px solid rgba(240, 240, 240, 0.1);
+  color: rgb(240, 240, 240);
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.admin-tab.active {
+  background-color: rgb(212, 175, 55);
+  color: rgb(15, 15, 18);
+  border-color: rgb(212, 175, 55);
+}
+.admin-table-wrapper {
+  background-color: rgb(25, 25, 30);
+  border-radius: 16px;
+  border: 1px solid rgba(240, 240, 240, 0.05);
+  overflow-x: auto;
+  padding: 1rem;
+}
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.admin-table th {
+  text-align: left;
+  padding: 1.2rem;
+  color: rgba(240, 240, 240, 0.6);
+  border-bottom: 1px solid rgba(240, 240, 240, 0.1);
+  font-weight: 500;
+}
+.admin-table td {
+  padding: 1.2rem;
+  color: rgb(240, 240, 240);
+  border-bottom: 1px solid rgba(240, 240, 240, 0.05);
+}
+.empty-row {
+  text-align: center;
+  color: rgba(240, 240, 240, 0.5);
+  padding: 3rem !important;
+}
+.amount-cell {
+  font-family: monospace;
+  font-size: 1.1rem;
+}
+.blood-cell {
+  color: rgb(220, 20, 60);
+  font-weight: bold;
+}
+.status-badge {
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.status-badge.success {
+  background-color: rgba(46, 204, 113, 0.1);
+  color: rgb(46, 204, 113);
+}
+.status-badge.pending {
+  background-color: rgba(241, 196, 15, 0.1);
+  color: rgb(241, 196, 15);
+}

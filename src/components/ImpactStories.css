@@ -1,0 +1,133 @@
+.impact-section {
+  padding: 6rem 2rem;
+  background-color: rgb(15, 15, 18);
+  border-top: 1px solid rgba(240, 240, 240, 0.05);
+}
+
+.impact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.impact-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.impact-title {
+  font-size: 2.5rem;
+  color: rgb(240, 240, 240);
+  margin-bottom: 1rem;
+}
+
+.impact-subtitle {
+  color: rgba(240, 240, 240, 0.7);
+  font-size: 1.125rem;
+}
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 3rem;
+}
+
+.impact-card {
+  background-color: rgb(25, 25, 30);
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(240, 240, 240, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.impact-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+}
+
+.impact-image-box {
+  position: relative;
+  height: 280px;
+  overflow: hidden;
+}
+
+.impact-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.impact-card:hover .impact-image {
+  transform: scale(1.05);
+}
+
+.impact-tag {
+  position: absolute;
+  top: 1.5rem;
+  left: 1.5rem;
+  background-color: rgba(25, 25, 30, 0.9);
+  backdrop-filter: blur(5px);
+  color: rgb(212, 175, 55);
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.impact-content {
+  padding: 2.5rem;
+}
+
+.impact-card-title {
+  font-size: 1.75rem;
+  color: rgb(240, 240, 240);
+  margin-bottom: 1rem;
+}
+
+.impact-card-desc {
+  color: rgba(240, 240, 240, 0.7);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+.read-more-btn {
+  background: transparent;
+  color: rgb(220, 20, 60);
+  font-weight: 600;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0;
+}
+
+.read-more-btn span {
+  transition: transform 0.3s ease;
+}
+
+.read-more-btn:hover span {
+  transform: translateX(5px);
+}
+
+@media (max-width: 768px) {
+  .impact-grid {
+    grid-template-columns: 1fr;
+  }
+  .impact-section {
+    padding: 4rem 1.5rem;
+  }
+  .impact-title {
+    font-size: 2rem;
+  }
+  .impact-card-title {
+    font-size: 1.5rem;
+  }
+  .impact-content {
+    padding: 1.5rem;
+  }
+  .impact-image-box {
+    height: 220px;
+  }
+}

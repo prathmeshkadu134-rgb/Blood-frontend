@@ -1,0 +1,133 @@
+.req-container {
+  padding: 4rem 2rem;
+  background-color: rgb(15, 15, 18);
+  min-height: calc(100vh - 80px);
+}
+.req-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+.req-title {
+  color: rgb(240, 240, 240);
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+.req-subtitle {
+  color: rgba(240, 240, 240, 0.7);
+  font-size: 1.1rem;
+}
+.req-layout {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+  align-items: flex-start;
+}
+.req-form-card {
+  background-color: rgb(25, 25, 30);
+  padding: 2rem;
+  border-radius: 16px;
+  border: 1px solid rgba(240, 240, 240, 0.05);
+}
+.req-form-card h3 {
+  color: rgb(240, 240, 240);
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(240, 240, 240, 0.1);
+  padding-bottom: 1rem;
+}
+.req-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.req-form input, .req-form select {
+  padding: 1rem;
+  background-color: rgb(15, 15, 18);
+  border: 1px solid rgba(240, 240, 240, 0.1);
+  border-radius: 8px;
+  color: rgb(240, 240, 240);
+  outline: none;
+}
+.req-submit-btn {
+  background-color: rgb(220, 20, 60);
+  color: rgb(240, 240, 240);
+  border: none;
+  border-radius: 8px;
+  padding: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.req-submit-btn:hover:not(:disabled) {
+  background-color: rgb(200, 15, 50);
+}
+.req-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+.req-card {
+  background-color: rgb(25, 25, 30);
+  padding: 1.5rem;
+  border-radius: 16px;
+  border: 1px solid rgba(240, 240, 240, 0.05);
+  position: relative;
+  transition: transform 0.3s ease;
+}
+.req-card:hover {
+  transform: translateY(-5px);
+  border-color: rgb(220, 20, 60);
+}
+.req-badge {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.critical-badge {
+  background-color: rgba(220, 20, 60, 0.1);
+  color: rgb(220, 20, 60);
+}
+.req-patient {
+  color: rgb(240, 240, 240);
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+.req-details {
+  color: rgba(240, 240, 240, 0.8);
+  font-size: 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+.req-volunteer-btn {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: transparent;
+  border: 1px solid rgb(212, 175, 55);
+  color: rgb(212, 175, 55);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+.req-volunteer-btn:hover {
+  background-color: rgba(212, 175, 55, 0.1);
+}
+.no-req {
+  color: rgba(240, 240, 240, 0.6);
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 3rem;
+  background-color: rgb(25, 25, 30);
+  border-radius: 16px;
+}
+@media (max-width: 768px) {
+  .req-layout {
+    grid-template-columns: 1fr;
+  }
+}

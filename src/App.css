@@ -1,0 +1,23 @@
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(15, 15, 18);
+}
+
+.main-content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.placeholder-page {
+  padding: 100px 20px;
+  text-align: center;
+  color: rgb(240, 240, 240);
+}
+
+.placeholder-page h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}

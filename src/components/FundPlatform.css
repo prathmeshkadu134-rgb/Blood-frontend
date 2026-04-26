@@ -1,0 +1,289 @@
+.fund-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  animation: fadeIn 0.6s ease;
+}
+
+.fund-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.fund-title {
+  font-size: 2.5rem;
+  color: rgb(240, 240, 240);
+  margin-bottom: 0.5rem;
+}
+
+.fund-subtitle {
+  color: rgba(240, 240, 240, 0.7);
+  font-size: 1.1rem;
+}
+
+.fund-card {
+  display: flex;
+  background-color: rgb(25, 25, 30);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(240, 240, 240, 0.05);
+}
+
+.case-details {
+  flex: 1;
+  padding: 3rem;
+  border-right: 1px solid rgba(240, 240, 240, 0.05);
+}
+
+.case-badge {
+  display: inline-block;
+  background-color: rgba(220, 20, 60, 0.1);
+  color: rgb(220, 20, 60);
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+}
+
+.case-title {
+  font-size: 2rem;
+  color: rgb(240, 240, 240);
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.case-image-wrapper {
+  margin-bottom: 1.5rem;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.case-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.case-description {
+  color: rgba(240, 240, 240, 0.8);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+.fund-progress {
+  background-color: rgb(15, 15, 18);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid rgba(240, 240, 240, 0.05);
+}
+
+.progress-stats {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 1rem;
+}
+
+.raised-amount {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: rgb(212, 175, 55);
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: rgba(240, 240, 240, 0.6);
+}
+
+.goal-amount {
+  font-size: 1rem;
+  color: rgba(240, 240, 240, 0.6);
+}
+
+.progress-bar-bg {
+  height: 8px;
+  background-color: rgba(240, 240, 240, 0.1);
+  border-radius: 4px;
+  margin-bottom: 0.8rem;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, rgb(212, 175, 55), rgb(240, 200, 80));
+  border-radius: 4px;
+}
+
+.days-left {
+  font-size: 0.85rem;
+  color: rgba(240, 240, 240, 0.6);
+  text-align: right;
+  font-weight: 500;
+}
+
+.donation-form {
+  flex: 1;
+  padding: 3rem;
+  background-color: rgb(20, 20, 24); /* Slightly darker for contrast */
+}
+
+.form-title {
+  font-size: 1.5rem;
+  color: rgb(240, 240, 240);
+  margin-bottom: 0.5rem;
+}
+
+.form-subtitle {
+  color: rgba(240, 240, 240, 0.6);
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+}
+
+.preset-amounts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.preset-btn {
+  background-color: transparent;
+  color: rgb(240, 240, 240);
+  border: 1px solid rgba(240, 240, 240, 0.2);
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.preset-btn:hover {
+  border-color: rgb(212, 175, 55);
+}
+
+.preset-btn.active {
+  background-color: rgba(212, 175, 55, 0.1);
+  border-color: rgb(212, 175, 55);
+  color: rgb(212, 175, 55);
+}
+
+.custom-amount-wrapper {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.currency-symbol {
+  position: absolute;
+  left: 1.2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: rgb(240, 240, 240);
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.custom-amount-input {
+  width: 100%;
+  background-color: rgb(15, 15, 18);
+  border: 1px solid rgba(240, 240, 240, 0.1);
+  padding: 1rem 1rem 1rem 2.5rem;
+  border-radius: 8px;
+  color: rgb(240, 240, 240);
+  font-size: 1.2rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.custom-amount-input:focus {
+  border-color: rgb(212, 175, 55);
+}
+
+.donor-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.form-input {
+  width: 100%;
+  background-color: rgb(15, 15, 18);
+  border: 1px solid rgba(240, 240, 240, 0.1);
+  padding: 1rem;
+  border-radius: 8px;
+  color: rgb(240, 240, 240);
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.form-input:focus {
+  border-color: rgb(220, 20, 60);
+}
+
+.security-notice {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+  color: rgba(240, 240, 240, 0.5);
+  font-size: 0.85rem;
+}
+
+.lock-icon {
+  font-size: 1rem;
+}
+
+.payment-btn {
+  width: 100%;
+  background-color: rgb(220, 20, 60);
+  color: rgb(240, 240, 240);
+  padding: 1.2rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(220, 20, 60, 0.3);
+  transition: all 0.3s ease;
+}
+
+.payment-btn:hover {
+  background-color: rgb(200, 15, 50);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(220, 20, 60, 0.5);
+}
+
+@media (max-width: 900px) {
+  .fund-card {
+    flex-direction: column;
+  }
+  .case-details, .donation-form {
+    border-right: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .fund-container {
+    padding: 2rem 1rem;
+  }
+  .fund-title {
+    font-size: 2rem;
+  }
+  .case-details, .donation-form {
+    padding: 1.5rem;
+  }
+  .case-title {
+    font-size: 1.5rem;
+  }
+  .preset-amounts {
+    grid-template-columns: 1fr;
+  }
+  .raised-amount {
+    font-size: 1.2rem;
+  }
+}

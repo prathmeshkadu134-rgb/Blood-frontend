@@ -1,0 +1,214 @@
+.registry-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.registry-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.registry-title {
+  font-size: 2.5rem;
+  color: rgb(240, 240, 240);
+  margin-bottom: 0.5rem;
+}
+
+.registry-subtitle {
+  color: rgba(240, 240, 240, 0.7);
+  font-size: 1.1rem;
+}
+
+.registry-filters {
+  display: flex;
+  gap: 1rem;
+  background-color: rgb(25, 25, 30);
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 3rem;
+  border: 1px solid rgba(240, 240, 240, 0.05);
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.filter-group-search {
+  flex: 2;
+  min-width: 250px;
+}
+
+.filter-group {
+  flex: 1;
+  min-width: 150px;
+}
+
+.search-input, .filter-select {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  background-color: rgb(15, 15, 18);
+  border: 1px solid rgba(240, 240, 240, 0.1);
+  border-radius: 8px;
+  color: rgb(240, 240, 240);
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.search-input:focus, .filter-select:focus {
+  border-color: rgb(220, 20, 60);
+}
+
+.search-btn {
+  background-color: rgb(220, 20, 60);
+  color: rgb(240, 240, 240);
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  flex: 1;
+  min-width: 150px;
+}
+
+.search-btn:hover {
+  background-color: rgb(200, 15, 50);
+}
+
+.donor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.donor-card {
+  background-color: rgb(25, 25, 30);
+  border-radius: 16px;
+  padding: 1.5rem;
+  border: 1px solid rgba(240, 240, 240, 0.05);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect precisely as required */
+.donor-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(220, 20, 60, 0.5);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.donor-card-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(240, 240, 240, 0.05);
+}
+
+.donor-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgb(220, 20, 60), rgb(150, 10, 40));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: rgb(240, 240, 240);
+}
+
+.donor-info {
+  flex: 1;
+}
+
+.donor-name {
+  font-size: 1.1rem;
+  color: rgb(240, 240, 240);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.verified-badge {
+  background-color: rgb(212, 175, 55);
+  color: rgb(15, 15, 18);
+  font-size: 0.7rem;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.donor-location {
+  font-size: 0.85rem;
+  color: rgba(240, 240, 240, 0.6);
+  margin-top: 0.2rem;
+}
+
+.donor-blood-group {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: rgb(220, 20, 60);
+  background-color: rgba(220, 20, 60, 0.1);
+  padding: 0.5rem 0.8rem;
+  border-radius: 8px;
+}
+
+.donor-card-body {
+  margin-bottom: 1.5rem;
+}
+
+.donor-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+}
+
+.stat-label {
+  color: rgba(240, 240, 240, 0.6);
+}
+
+.stat-value {
+  color: rgb(240, 240, 240);
+  font-weight: 500;
+}
+
+.contact-btn {
+  width: 100%;
+  background-color: transparent;
+  color: rgb(240, 240, 240);
+  border: 1px solid rgba(240, 240, 240, 0.2);
+  padding: 0.8rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.donor-card:hover .contact-btn {
+  background-color: rgb(220, 20, 60);
+  border-color: rgb(220, 20, 60);
+}
+
+@media (max-width: 768px) {
+  .registry-container {
+    padding: 2rem 1rem;
+  }
+  .registry-title {
+    font-size: 2rem;
+  }
+  .registry-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .filter-group-search, .filter-group, .search-btn {
+    width: 100%;
+  }
+}
